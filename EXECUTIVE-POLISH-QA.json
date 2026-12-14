@@ -1,0 +1,36 @@
+{
+  "release": "Executive Polish",
+  "html_pages": 36,
+  "all_headers_updated": true,
+  "brand_mark": "assets/svg/logo.svg (same file as header)",
+  "story_film": {
+    "duration_seconds": 32.291667,
+    "fps": 24,
+    "desktop": [
+      1920,
+      1080
+    ],
+    "mobile": [
+      1280,
+      720
+    ],
+    "evening_grade_seconds": [
+      25.791667,
+      28.291667
+    ],
+    "chapter_cues": [
+      0,
+      4,
+      9,
+      13,
+      15.791667,
+      25.791667,
+      32.291667
+    ],
+    "decode": "pass"
+  },
+  "javascript_syntax": "pass",
+  "targeted_local_header_story_video_references": "pass",
+  "full_browser_preview": "blocked by administrator on both file:// and local HTTP; desktop/mobile visual and interaction smoke test still required",
+  "new_generative_credits": 0
+}

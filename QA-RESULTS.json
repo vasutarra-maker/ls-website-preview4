@@ -1,0 +1,4425 @@
+{
+  "source_zip_bytes": 234476941,
+  "encoding": [
+    {
+      "file": "hero-main.mp4",
+      "original_bytes": 3599394,
+      "desktop_bytes": 2023709,
+      "mobile_bytes": 534915,
+      "source": {
+        "width": 1904,
+        "height": 1088,
+        "r_frame_rate": "24/1",
+        "duration": "4.250000"
+      }
+    },
+    {
+      "file": "agent-loadflow.mp4",
+      "original_bytes": 3803536,
+      "desktop_bytes": 2007767,
+      "mobile_bytes": 532888,
+      "source": {
+        "width": 1904,
+        "height": 1088,
+        "r_frame_rate": "24/1",
+        "duration": "4.250000"
+      }
+    },
+    {
+      "file": "chapter-03.mp4",
+      "original_bytes": 8157834,
+      "desktop_bytes": 1961881,
+      "mobile_bytes": 648085,
+      "source": {
+        "width": 3840,
+        "height": 2020,
+        "r_frame_rate": "24/1",
+        "duration": "5.333333"
+      }
+    },
+    {
+      "file": "engineering.mp4",
+      "original_bytes": 7111142,
+      "desktop_bytes": 1808997,
+      "mobile_bytes": 625386,
+      "source": {
+        "width": 3840,
+        "height": 2160,
+        "r_frame_rate": "24/1",
+        "duration": "5.083333"
+      }
+    },
+    {
+      "file": "agent-docflow.mp4",
+      "original_bytes": 879782,
+      "desktop_bytes": 750078,
+      "mobile_bytes": 239606,
+      "source": {
+        "width": 1904,
+        "height": 1088,
+        "r_frame_rate": "24/1",
+        "duration": "4.250000"
+      }
+    },
+    {
+      "file": "agent-custom.mp4",
+      "original_bytes": 1370094,
+      "desktop_bytes": 1138569,
+      "mobile_bytes": 447446,
+      "source": {
+        "width": 1904,
+        "height": 1088,
+        "r_frame_rate": "24/1",
+        "duration": "4.250000"
+      }
+    },
+    {
+      "file": "agent-invoiceflow.mp4",
+      "original_bytes": 25650223,
+      "desktop_bytes": 5454665,
+      "mobile_bytes": 1215103,
+      "source": {
+        "width": 3840,
+        "height": 2160,
+        "r_frame_rate": "24/1",
+        "duration": "15.125000"
+      }
+    },
+    {
+      "file": "chapter-05.mp4",
+      "original_bytes": 1572533,
+      "desktop_bytes": 1099267,
+      "mobile_bytes": 432775,
+      "source": {
+        "width": 1904,
+        "height": 1088,
+        "r_frame_rate": "24/1",
+        "duration": "4.250000"
+      }
+    },
+    {
+      "file": "chapter-02.mp4",
+      "original_bytes": 12829242,
+      "desktop_bytes": 2894445,
+      "mobile_bytes": 924191,
+      "source": {
+        "width": 3840,
+        "height": 2160,
+        "r_frame_rate": "24/1",
+        "duration": "7.833333"
+      }
+    },
+    {
+      "file": "problem.mp4",
+      "original_bytes": 22073692,
+      "desktop_bytes": 2242292,
+      "mobile_bytes": 855224,
+      "source": {
+        "width": 3840,
+        "height": 2160,
+        "r_frame_rate": "24/1",
+        "duration": "10.000000"
+      }
+    },
+    {
+      "file": "agent-rpa.mp4",
+      "original_bytes": 6716096,
+      "desktop_bytes": 2277990,
+      "mobile_bytes": 581325,
+      "source": {
+        "width": 3840,
+        "height": 2160,
+        "r_frame_rate": "24/1",
+        "duration": "7.166667"
+      }
+    },
+    {
+      "file": "chapter-01.mp4",
+      "original_bytes": 12733253,
+      "desktop_bytes": 1470095,
+      "mobile_bytes": 442940,
+      "source": {
+        "width": 3840,
+        "height": 2160,
+        "r_frame_rate": "24/1",
+        "duration": "7.916667"
+      }
+    },
+    {
+      "file": "agent-trackflow.mp4",
+      "original_bytes": 10847903,
+      "desktop_bytes": 2621256,
+      "mobile_bytes": 692564,
+      "source": {
+        "width": 3840,
+        "height": 2160,
+        "r_frame_rate": "24/1",
+        "duration": "5.750000"
+      }
+    },
+    {
+      "file": "chapter-06.mp4",
+      "original_bytes": 10916090,
+      "desktop_bytes": 1636573,
+      "mobile_bytes": 676096,
+      "source": {
+        "width": 4096,
+        "height": 2160,
+        "r_frame_rate": "24/1",
+        "duration": "7.833333"
+      }
+    },
+    {
+      "file": "agent-voice.mp4",
+      "original_bytes": 9028298,
+      "desktop_bytes": 2514763,
+      "mobile_bytes": 599000,
+      "source": {
+        "width": 3840,
+        "height": 2160,
+        "r_frame_rate": "24/1",
+        "duration": "6.875000"
+      }
+    },
+    {
+      "file": "agent-pricing.mp4",
+      "original_bytes": 4420155,
+      "desktop_bytes": 1733297,
+      "mobile_bytes": 507794,
+      "source": {
+        "width": 3840,
+        "height": 2160,
+        "r_frame_rate": "24/1",
+        "duration": "7.083333"
+      }
+    },
+    {
+      "file": "agent-chat.mp4",
+      "original_bytes": 6334539,
+      "desktop_bytes": 1949863,
+      "mobile_bytes": 469321,
+      "source": {
+        "width": 3840,
+        "height": 2160,
+        "r_frame_rate": "24/1",
+        "duration": "5.625000"
+      }
+    },
+    {
+      "file": "agent-mail2order.mp4",
+      "original_bytes": 12356031,
+      "desktop_bytes": 2295470,
+      "mobile_bytes": 469300,
+      "source": {
+        "width": 3840,
+        "height": 2160,
+        "r_frame_rate": "24/1",
+        "duration": "10.708333"
+      }
+    },
+    {
+      "file": "chapter-04.mp4",
+      "original_bytes": 10772934,
+      "desktop_bytes": 1049893,
+      "mobile_bytes": 353773,
+      "source": {
+        "width": 4096,
+        "height": 2160,
+        "r_frame_rate": "24/1",
+        "duration": "7.916667"
+      }
+    },
+    {
+      "file": "closing-freight.mp4",
+      "original_bytes": 17134063,
+      "desktop_bytes": 2864389,
+      "mobile_bytes": 612965,
+      "source": {
+        "width": 3840,
+        "height": 2160,
+        "r_frame_rate": "24/1",
+        "duration": "22.125000"
+      }
+    },
+    {
+      "file": "magnific_conventional-american-semi-tractor-pulls-out-of-the-dock_1lmUPmyr4r.mp4",
+      "original_bytes": 19466007,
+      "desktop_bytes": 2289514,
+      "mobile_bytes": 612473,
+      "source": {
+        "width": 1904,
+        "height": 1088,
+        "r_frame_rate": "24/1",
+        "duration": "5.041667"
+      }
+    }
+  ],
+  "media_probe": [
+    {
+      "file": "Vids/magnific_conventional-american-semi-tractor-pulls-out-of-the-dock_1lmUPmyr4r-mobile.mp4",
+      "codec_name": "h264",
+      "width": 1260,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "duration": "5.041667",
+      "bytes": 612473
+    },
+    {
+      "file": "Vids/magnific_conventional-american-semi-tractor-pulls-out-of-the-dock_1lmUPmyr4r.mp4",
+      "codec_name": "h264",
+      "width": 1890,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "duration": "5.041667",
+      "bytes": 2289514
+    },
+    {
+      "file": "Vids/refresh/agent-rpa-mobile.mp4",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "duration": "7.208333",
+      "bytes": 581325
+    },
+    {
+      "file": "Vids/refresh/chapter-01-mobile.mp4",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "duration": "7.916667",
+      "bytes": 442940
+    },
+    {
+      "file": "Vids/refresh/hero-main.mp4",
+      "codec_name": "h264",
+      "width": 1904,
+      "height": 1088,
+      "pix_fmt": "yuv420p",
+      "duration": "4.250000",
+      "bytes": 2023709
+    },
+    {
+      "file": "Vids/refresh/agent-loadflow.mp4",
+      "codec_name": "h264",
+      "width": 1904,
+      "height": 1088,
+      "pix_fmt": "yuv420p",
+      "duration": "4.250000",
+      "bytes": 2007767
+    },
+    {
+      "file": "Vids/refresh/chapter-03.mp4",
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1010,
+      "pix_fmt": "yuv420p",
+      "duration": "5.375000",
+      "bytes": 1961881
+    },
+    {
+      "file": "Vids/refresh/chapter-02-mobile.mp4",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "duration": "7.875000",
+      "bytes": 924191
+    },
+    {
+      "file": "Vids/refresh/engineering.mp4",
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "duration": "5.125000",
+      "bytes": 1808997
+    },
+    {
+      "file": "Vids/refresh/agent-docflow.mp4",
+      "codec_name": "h264",
+      "width": 1904,
+      "height": 1088,
+      "pix_fmt": "yuv420p",
+      "duration": "4.250000",
+      "bytes": 750078
+    },
+    {
+      "file": "Vids/refresh/chapter-04-mobile.mp4",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 676,
+      "pix_fmt": "yuv420p",
+      "duration": "7.916667",
+      "bytes": 353773
+    },
+    {
+      "file": "Vids/refresh/agent-custom.mp4",
+      "codec_name": "h264",
+      "width": 1904,
+      "height": 1088,
+      "pix_fmt": "yuv420p",
+      "duration": "4.250000",
+      "bytes": 1138569
+    },
+    {
+      "file": "Vids/refresh/agent-invoiceflow.mp4",
+      "codec_name": "h264",
+      "width": 2560,
+      "height": 1440,
+      "pix_fmt": "yuv420p",
+      "duration": "15.125000",
+      "bytes": 5454665
+    },
+    {
+      "file": "Vids/refresh/chapter-03-mobile.mp4",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 674,
+      "pix_fmt": "yuv420p",
+      "duration": "5.375000",
+      "bytes": 648085
+    },
+    {
+      "file": "Vids/refresh/agent-custom-mobile.mp4",
+      "codec_name": "h264",
+      "width": 1260,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "duration": "4.250000",
+      "bytes": 447446
+    },
+    {
+      "file": "Vids/refresh/chapter-05.mp4",
+      "codec_name": "h264",
+      "width": 1890,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "duration": "4.250000",
+      "bytes": 1099267
+    },
+    {
+      "file": "Vids/refresh/chapter-02.mp4",
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "duration": "7.875000",
+      "bytes": 2894445
+    },
+    {
+      "file": "Vids/refresh/problem.mp4",
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "duration": "10.000000",
+      "bytes": 2242292
+    },
+    {
+      "file": "Vids/refresh/agent-rpa.mp4",
+      "codec_name": "h264",
+      "width": 2560,
+      "height": 1440,
+      "pix_fmt": "yuv420p",
+      "duration": "7.208333",
+      "bytes": 2277990
+    },
+    {
+      "file": "Vids/refresh/agent-voice-mobile.mp4",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "duration": "6.875000",
+      "bytes": 599000
+    },
+    {
+      "file": "Vids/refresh/chapter-01.mp4",
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "duration": "7.916667",
+      "bytes": 1470095
+    },
+    {
+      "file": "Vids/refresh/agent-trackflow.mp4",
+      "codec_name": "h264",
+      "width": 2560,
+      "height": 1440,
+      "pix_fmt": "yuv420p",
+      "duration": "5.750000",
+      "bytes": 2621256
+    },
+    {
+      "file": "Vids/refresh/agent-pricing-mobile.mp4",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "duration": "7.125000",
+      "bytes": 507794
+    },
+    {
+      "file": "Vids/refresh/chapter-06.mp4",
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1012,
+      "pix_fmt": "yuv420p",
+      "duration": "7.875000",
+      "bytes": 1636573
+    },
+    {
+      "file": "Vids/refresh/agent-loadflow-mobile.mp4",
+      "codec_name": "h264",
+      "width": 1260,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "duration": "4.250000",
+      "bytes": 532888
+    },
+    {
+      "file": "Vids/refresh/engineering-mobile.mp4",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "duration": "5.125000",
+      "bytes": 625386
+    },
+    {
+      "file": "Vids/refresh/agent-voice.mp4",
+      "codec_name": "h264",
+      "width": 2560,
+      "height": 1440,
+      "pix_fmt": "yuv420p",
+      "duration": "6.875000",
+      "bytes": 2514763
+    },
+    {
+      "file": "Vids/refresh/hero-main-mobile.mp4",
+      "codec_name": "h264",
+      "width": 1260,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "duration": "4.250000",
+      "bytes": 534915
+    },
+    {
+      "file": "Vids/refresh/agent-pricing.mp4",
+      "codec_name": "h264",
+      "width": 2560,
+      "height": 1440,
+      "pix_fmt": "yuv420p",
+      "duration": "7.125000",
+      "bytes": 1733297
+    },
+    {
+      "file": "Vids/refresh/problem-mobile.mp4",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "duration": "10.000000",
+      "bytes": 855224
+    },
+    {
+      "file": "Vids/refresh/chapter-05-mobile.mp4",
+      "codec_name": "h264",
+      "width": 1260,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "duration": "4.250000",
+      "bytes": 432775
+    },
+    {
+      "file": "Vids/refresh/agent-chat.mp4",
+      "codec_name": "h264",
+      "width": 2560,
+      "height": 1440,
+      "pix_fmt": "yuv420p",
+      "duration": "5.625000",
+      "bytes": 1949863
+    },
+    {
+      "file": "Vids/refresh/agent-invoiceflow-mobile.mp4",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "duration": "15.125000",
+      "bytes": 1215103
+    },
+    {
+      "file": "Vids/refresh/agent-mail2order.mp4",
+      "codec_name": "h264",
+      "width": 2560,
+      "height": 1440,
+      "pix_fmt": "yuv420p",
+      "duration": "10.708333",
+      "bytes": 2295470
+    },
+    {
+      "file": "Vids/refresh/chapter-04.mp4",
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1012,
+      "pix_fmt": "yuv420p",
+      "duration": "7.916667",
+      "bytes": 1049893
+    },
+    {
+      "file": "Vids/refresh/agent-mail2order-mobile.mp4",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "duration": "10.708333",
+      "bytes": 469300
+    },
+    {
+      "file": "Vids/refresh/agent-trackflow-mobile.mp4",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "duration": "5.750000",
+      "bytes": 692564
+    },
+    {
+      "file": "Vids/refresh/agent-chat-mobile.mp4",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "duration": "5.625000",
+      "bytes": 469321
+    },
+    {
+      "file": "Vids/refresh/closing-freight.mp4",
+      "codec_name": "h264",
+      "width": 2560,
+      "height": 1440,
+      "pix_fmt": "yuv420p",
+      "duration": "22.125000",
+      "bytes": 2864389
+    },
+    {
+      "file": "Vids/refresh/agent-docflow-mobile.mp4",
+      "codec_name": "h264",
+      "width": 1260,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "duration": "4.250000",
+      "bytes": 239606
+    },
+    {
+      "file": "Vids/refresh/chapter-06-mobile.mp4",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 676,
+      "pix_fmt": "yuv420p",
+      "duration": "7.875000",
+      "bytes": 676096
+    },
+    {
+      "file": "Vids/refresh/closing-freight-mobile.mp4",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "duration": "22.125000",
+      "bytes": 612965
+    }
+  ],
+  "static_layout": [
+    {
+      "route": "home",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Freight, orchestrated.From partner to payment."
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "order-creator",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Mail2Order Agent"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "document-reader",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "DocFlow Agent"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "rate-negotiator",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Intelligent Pricing Engine"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "capacity-matcher",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "LoadFlow Agent"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "invoice-processing",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "InvoiceFlow Agent"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "shipment-tracking",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "TrackFlow Agent"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "voice-assistant",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Voice Agent"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "messaging-assistant",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Chat Assistant"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "portal-navigator",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "RPA and Workflow Automation"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "custom-agent",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Custom Agentic AI"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "freight-brokers",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Logistics Studio for freight brokers"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "truckload-carriers",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Logistics Studio for truckload carriers"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "ltl-carriers",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Logistics Studio for ltl carriers"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "shippers",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Logistics Studio for shippers"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "warehouses-3pl",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Logistics Studio for warehouses and 3pls"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "orchestration-studio",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Orchestration Studio"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "context-vault",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Context Vault"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "guardrail-engine",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Guardrail Engine"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "trust-security",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Trust and Security"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "tms",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "TMS integration"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "external-apis-mcp",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "External APIs and MCP"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "communication-channels",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Communication channels"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "business-platforms",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Business platforms"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "enterprise-applications",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Enterprise Services"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "edi-services",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "EDI Services"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "middleware-integration",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Integration Services"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "platform",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "One platform behind every automated freight decision"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "agents",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "The agent fleet"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "solutions",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Solutions for every seat in freight"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "services",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Engineering services for logistics"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "integrations",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Integrations"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "company",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "We take the manual work out of freight"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "book-a-demo",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Book a demo of Logistics Studio"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "login",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Sign in"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "about",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "visibleH1": [
+        "Orchestrating people, AI agents and systems across freight."
+      ],
+      "outliers": [
+        {
+          "t": "Imaginnovate grows into a group of more than 400 developers acros",
+          "x": 376.33935546875,
+          "r": 619.03564453125
+        },
+        {
+          "t": "A US focused staff augmentation division serves six enterprise cl",
+          "x": 698.52685546875,
+          "r": 941.22314453125
+        },
+        {
+          "t": "Embedded EDI engineers help a US 3PL complete its TIE Kinetix to ",
+          "x": 1020.71435546875,
+          "r": 1263.41064453125
+        },
+        {
+          "t": "Logistics Studio launches as an AI native studio for freight, del",
+          "x": 1342.90185546875,
+          "r": 1585.59814453125
+        }
+      ],
+      "outlierCount": 4
+    },
+    {
+      "route": "home",
+      "viewport": "768x1024",
+      "width": 768,
+      "scrollWidth": 768,
+      "visibleH1": [
+        "Freight, orchestrated.From partner to payment."
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "custom-agent",
+      "viewport": "768x1024",
+      "width": 768,
+      "scrollWidth": 768,
+      "visibleH1": [
+        "Custom Agentic AI"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "agents",
+      "viewport": "768x1024",
+      "width": 768,
+      "scrollWidth": 768,
+      "visibleH1": [
+        "The agent fleet"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "book-a-demo",
+      "viewport": "768x1024",
+      "width": 768,
+      "scrollWidth": 768,
+      "visibleH1": [
+        "Book a demo of Logistics Studio"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "company",
+      "viewport": "768x1024",
+      "width": 768,
+      "scrollWidth": 768,
+      "visibleH1": [
+        "We take the manual work out of freight"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "about",
+      "viewport": "768x1024",
+      "width": 768,
+      "scrollWidth": 768,
+      "visibleH1": [
+        "Orchestrating people, AI agents and systems across freight."
+      ],
+      "outliers": [
+        {
+          "t": "Imaginnovate grows into a group of more than 400 developers acros",
+          "x": 554.8137817382812,
+          "r": 812.373779296875
+        },
+        {
+          "t": "A US focused staff augmentation division serves six enterprise cl",
+          "x": 892.813720703125,
+          "r": 1150.373779296875
+        },
+        {
+          "t": "Embedded EDI engineers help a US 3PL complete its TIE Kinetix to ",
+          "x": 1230.813720703125,
+          "r": 1488.373779296875
+        },
+        {
+          "t": "Logistics Studio launches as an AI native studio for freight, del",
+          "x": 1568.813720703125,
+          "r": 1826.373779296875
+        }
+      ],
+      "outlierCount": 4
+    },
+    {
+      "route": "home",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Freight, orchestrated.From partner to payment."
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "order-creator",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Mail2Order Agent"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "document-reader",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "DocFlow Agent"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "rate-negotiator",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Intelligent Pricing Engine"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "capacity-matcher",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "LoadFlow Agent"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "invoice-processing",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "InvoiceFlow Agent"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "shipment-tracking",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "TrackFlow Agent"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "voice-assistant",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Voice Agent"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "messaging-assistant",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Chat Assistant"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "portal-navigator",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "RPA and Workflow Automation"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "custom-agent",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Custom Agentic AI"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "freight-brokers",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Logistics Studio for freight brokers"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "truckload-carriers",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Logistics Studio for truckload carriers"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "ltl-carriers",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Logistics Studio for ltl carriers"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "shippers",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Logistics Studio for shippers"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "warehouses-3pl",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Logistics Studio for warehouses and 3pls"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "orchestration-studio",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Orchestration Studio"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "context-vault",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Context Vault"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "guardrail-engine",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Guardrail Engine"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "trust-security",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Trust and Security"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "tms",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "TMS integration"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "external-apis-mcp",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "External APIs and MCP"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "communication-channels",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Communication channels"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "business-platforms",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Business platforms"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "enterprise-applications",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Enterprise Services"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "edi-services",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "EDI Services"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "middleware-integration",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Integration Services"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "platform",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "One platform behind every automated freight decision"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "agents",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "The agent fleet"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "solutions",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Solutions for every seat in freight"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "services",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Engineering services for logistics"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "integrations",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Integrations"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "company",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "We take the manual work out of freight"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "book-a-demo",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Book a demo of Logistics Studio"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "login",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Sign in"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "about",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "visibleH1": [
+        "Orchestrating people, AI agents and systems across freight."
+      ],
+      "outliers": [
+        {
+          "t": "A US focused staff augmentation division serves six enterprise cl",
+          "x": 1195.219970703125,
+          "r": 1452.780029296875
+        },
+        {
+          "t": "Embedded EDI engineers help a US 3PL complete its TIE Kinetix to ",
+          "x": 1533.219970703125,
+          "r": 1790.780029296875
+        },
+        {
+          "t": "Logistics Studio launches as an AI native studio for freight, del",
+          "x": 1871.219970703125,
+          "r": 2128.780029296875
+        }
+      ],
+      "outlierCount": 3
+    },
+    {
+      "route": "home",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Freight, orchestrated.From partner to payment."
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "order-creator",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Mail2Order Agent"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "document-reader",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "DocFlow Agent"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "rate-negotiator",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Intelligent Pricing Engine"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "capacity-matcher",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "LoadFlow Agent"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "invoice-processing",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "InvoiceFlow Agent"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "shipment-tracking",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "TrackFlow Agent"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "voice-assistant",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Voice Agent"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "messaging-assistant",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Chat Assistant"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "portal-navigator",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "RPA and Workflow Automation"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "custom-agent",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Custom Agentic AI"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "freight-brokers",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Logistics Studio for freight brokers"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "truckload-carriers",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Logistics Studio for truckload carriers"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "ltl-carriers",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Logistics Studio for ltl carriers"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "shippers",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Logistics Studio for shippers"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "warehouses-3pl",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Logistics Studio for warehouses and 3pls"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "orchestration-studio",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Orchestration Studio"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "context-vault",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Context Vault"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "guardrail-engine",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Guardrail Engine"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "trust-security",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Trust and Security"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "tms",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "TMS integration"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "external-apis-mcp",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "External APIs and MCP"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "communication-channels",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Communication channels"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "business-platforms",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Business platforms"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "enterprise-applications",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Enterprise Services"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "edi-services",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "EDI Services"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "middleware-integration",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Integration Services"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "platform",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "One platform behind every automated freight decision"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "agents",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "The agent fleet"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "solutions",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Solutions for every seat in freight"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "services",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Engineering services for logistics"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "integrations",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Integrations"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "company",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "We take the manual work out of freight"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "book-a-demo",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Book a demo of Logistics Studio"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "login",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Sign in"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "about",
+      "viewport": "2560x1440",
+      "width": 2560,
+      "scrollWidth": 2560,
+      "visibleH1": [
+        "Orchestrating people, AI agents and systems across freight."
+      ],
+      "outliers": [
+        {
+          "t": "Logistics Studio launches as an AI native studio for freight, del",
+          "x": 2375.22021484375,
+          "r": 2632.780029296875
+        }
+      ],
+      "outlierCount": 1
+    },
+    {
+      "route": "home",
+      "viewport": "3840x2160",
+      "width": 3840,
+      "scrollWidth": 3840,
+      "visibleH1": [
+        "Freight, orchestrated.From partner to payment."
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "custom-agent",
+      "viewport": "3840x2160",
+      "width": 3840,
+      "scrollWidth": 3840,
+      "visibleH1": [
+        "Custom Agentic AI"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "agents",
+      "viewport": "3840x2160",
+      "width": 3840,
+      "scrollWidth": 3840,
+      "visibleH1": [
+        "The agent fleet"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "book-a-demo",
+      "viewport": "3840x2160",
+      "width": 3840,
+      "scrollWidth": 3840,
+      "visibleH1": [
+        "Book a demo of Logistics Studio"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "company",
+      "viewport": "3840x2160",
+      "width": 3840,
+      "scrollWidth": 3840,
+      "visibleH1": [
+        "We take the manual work out of freight"
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    },
+    {
+      "route": "about",
+      "viewport": "3840x2160",
+      "width": 3840,
+      "scrollWidth": 3840,
+      "visibleH1": [
+        "Orchestrating people, AI agents and systems across freight."
+      ],
+      "outliers": [],
+      "outlierCount": 0
+    }
+  ],
+  "runtime_layout": [
+    {
+      "route": "home",
+      "viewport": "390x844",
+      "title": "Logistics Studio | AI Freight Automation, EDI & Engineering",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": true,
+      "content": 0,
+      "links": 125,
+      "heading": "Freight, orchestrated.From partner to payment.",
+      "errors": []
+    },
+    {
+      "route": "order-creator",
+      "viewport": "390x844",
+      "title": "Mail2Order Agent | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 2498,
+      "links": 105,
+      "heading": "Mail2Order Agent",
+      "errors": []
+    },
+    {
+      "route": "document-reader",
+      "viewport": "390x844",
+      "title": "DocFlow Agent | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 2355,
+      "links": 105,
+      "heading": "DocFlow Agent",
+      "errors": []
+    },
+    {
+      "route": "rate-negotiator",
+      "viewport": "390x844",
+      "title": "Intelligent Pricing Engine | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 2087,
+      "links": 105,
+      "heading": "Intelligent Pricing Engine",
+      "errors": []
+    },
+    {
+      "route": "capacity-matcher",
+      "viewport": "390x844",
+      "title": "LoadFlow Agent | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 2096,
+      "links": 105,
+      "heading": "LoadFlow Agent",
+      "errors": []
+    },
+    {
+      "route": "invoice-processing",
+      "viewport": "390x844",
+      "title": "InvoiceFlow Agent | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 2349,
+      "links": 104,
+      "heading": "InvoiceFlow Agent",
+      "errors": []
+    },
+    {
+      "route": "shipment-tracking",
+      "viewport": "390x844",
+      "title": "TrackFlow Agent | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 2461,
+      "links": 104,
+      "heading": "TrackFlow Agent",
+      "errors": []
+    },
+    {
+      "route": "voice-assistant",
+      "viewport": "390x844",
+      "title": "Voice Agent | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 2114,
+      "links": 105,
+      "heading": "Voice Agent",
+      "errors": []
+    },
+    {
+      "route": "messaging-assistant",
+      "viewport": "390x844",
+      "title": "Chat Assistant | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 2014,
+      "links": 105,
+      "heading": "Chat Assistant",
+      "errors": []
+    },
+    {
+      "route": "portal-navigator",
+      "viewport": "390x844",
+      "title": "RPA and Workflow Automation | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 3107,
+      "links": 105,
+      "heading": "RPA and Workflow Automation",
+      "errors": []
+    },
+    {
+      "route": "custom-agent",
+      "viewport": "390x844",
+      "title": "Custom Agentic AI | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 1797,
+      "links": 105,
+      "heading": "Custom Agentic AI",
+      "errors": []
+    },
+    {
+      "route": "freight-brokers",
+      "viewport": "390x844",
+      "title": "Logistics Studio for freight brokers | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 1711,
+      "links": 105,
+      "heading": "Logistics Studio for freight brokers",
+      "errors": []
+    },
+    {
+      "route": "truckload-carriers",
+      "viewport": "390x844",
+      "title": "Logistics Studio for truckload carriers | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 1736,
+      "links": 105,
+      "heading": "Logistics Studio for truckload carriers",
+      "errors": []
+    },
+    {
+      "route": "ltl-carriers",
+      "viewport": "390x844",
+      "title": "Logistics Studio for ltl carriers | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 1700,
+      "links": 105,
+      "heading": "Logistics Studio for ltl carriers",
+      "errors": []
+    },
+    {
+      "route": "shippers",
+      "viewport": "390x844",
+      "title": "Logistics Studio for shippers | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 1704,
+      "links": 105,
+      "heading": "Logistics Studio for shippers",
+      "errors": []
+    },
+    {
+      "route": "warehouses-3pl",
+      "viewport": "390x844",
+      "title": "Logistics Studio for warehouses and 3pls | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 1704,
+      "links": 105,
+      "heading": "Logistics Studio for warehouses and 3pls",
+      "errors": []
+    },
+    {
+      "route": "orchestration-studio",
+      "viewport": "390x844",
+      "title": "Orchestration Studio | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 1056,
+      "links": 104,
+      "heading": "Orchestration Studio",
+      "errors": []
+    },
+    {
+      "route": "context-vault",
+      "viewport": "390x844",
+      "title": "Context Vault | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 1035,
+      "links": 104,
+      "heading": "Context Vault",
+      "errors": []
+    },
+    {
+      "route": "guardrail-engine",
+      "viewport": "390x844",
+      "title": "Guardrail Engine | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 982,
+      "links": 104,
+      "heading": "Guardrail Engine",
+      "errors": []
+    },
+    {
+      "route": "trust-security",
+      "viewport": "390x844",
+      "title": "Trust and Security | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 984,
+      "links": 104,
+      "heading": "Trust and Security",
+      "errors": []
+    },
+    {
+      "route": "tms",
+      "viewport": "390x844",
+      "title": "TMS integration | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 1596,
+      "links": 101,
+      "heading": "TMS integration",
+      "errors": []
+    },
+    {
+      "route": "external-apis-mcp",
+      "viewport": "390x844",
+      "title": "External APIs and MCP | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 1536,
+      "links": 101,
+      "heading": "External APIs and MCP",
+      "errors": []
+    },
+    {
+      "route": "communication-channels",
+      "viewport": "390x844",
+      "title": "Communication channels | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 1474,
+      "links": 101,
+      "heading": "Communication channels",
+      "errors": []
+    },
+    {
+      "route": "business-platforms",
+      "viewport": "390x844",
+      "title": "Business platforms | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 1693,
+      "links": 101,
+      "heading": "Business platforms",
+      "errors": []
+    },
+    {
+      "route": "enterprise-applications",
+      "viewport": "390x844",
+      "title": "Enterprise Services | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 1946,
+      "links": 103,
+      "heading": "Enterprise Services",
+      "errors": []
+    },
+    {
+      "route": "edi-services",
+      "viewport": "390x844",
+      "title": "EDI Services | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 1839,
+      "links": 103,
+      "heading": "EDI Services",
+      "errors": []
+    },
+    {
+      "route": "middleware-integration",
+      "viewport": "390x844",
+      "title": "Integration Services | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 1553,
+      "links": 103,
+      "heading": "Integration Services",
+      "errors": []
+    },
+    {
+      "route": "platform",
+      "viewport": "390x844",
+      "title": "One platform behind every automated freight decision | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 1622,
+      "links": 104,
+      "heading": "One platform behind every automated freight decision",
+      "errors": []
+    },
+    {
+      "route": "agents",
+      "viewport": "390x844",
+      "title": "The agent fleet | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 1589,
+      "links": 111,
+      "heading": "The agent fleet",
+      "errors": []
+    },
+    {
+      "route": "solutions",
+      "viewport": "390x844",
+      "title": "Solutions for every seat in freight | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 837,
+      "links": 105,
+      "heading": "Solutions for every seat in freight",
+      "errors": []
+    },
+    {
+      "route": "services",
+      "viewport": "390x844",
+      "title": "Engineering services for logistics | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 1061,
+      "links": 103,
+      "heading": "Engineering services for logistics",
+      "errors": []
+    },
+    {
+      "route": "integrations",
+      "viewport": "390x844",
+      "title": "Integrations | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 2142,
+      "links": 108,
+      "heading": "Integrations",
+      "errors": []
+    },
+    {
+      "route": "company",
+      "viewport": "390x844",
+      "title": "We take the manual work out of freight | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 1223,
+      "links": 101,
+      "heading": "We take the manual work out of freight",
+      "errors": []
+    },
+    {
+      "route": "book-a-demo",
+      "viewport": "390x844",
+      "title": "Get in Touch | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 272,
+      "links": 96,
+      "heading": "Book a demo of Logistics Studio",
+      "errors": []
+    },
+    {
+      "route": "login",
+      "viewport": "390x844",
+      "title": "Sign in | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 109,
+      "links": 97,
+      "heading": "Sign in",
+      "errors": []
+    },
+    {
+      "route": "about",
+      "viewport": "390x844",
+      "title": "Orchestrating people, AI agents and systems across freight . | Logistics Studio",
+      "sw": 390,
+      "vw": 390,
+      "homeVisible": false,
+      "content": 3276,
+      "links": 99,
+      "heading": "Orchestrating people, AI agents and systems across freight.",
+      "errors": []
+    },
+    {
+      "route": "home",
+      "viewport": "1440x900",
+      "title": "Logistics Studio | AI Freight Automation, EDI & Engineering",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": true,
+      "content": 0,
+      "links": 125,
+      "heading": "Freight, orchestrated.From partner to payment.",
+      "errors": []
+    },
+    {
+      "route": "order-creator",
+      "viewport": "1440x900",
+      "title": "Mail2Order Agent | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 2498,
+      "links": 105,
+      "heading": "Mail2Order Agent",
+      "errors": []
+    },
+    {
+      "route": "document-reader",
+      "viewport": "1440x900",
+      "title": "DocFlow Agent | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 2355,
+      "links": 105,
+      "heading": "DocFlow Agent",
+      "errors": []
+    },
+    {
+      "route": "rate-negotiator",
+      "viewport": "1440x900",
+      "title": "Intelligent Pricing Engine | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 2087,
+      "links": 105,
+      "heading": "Intelligent Pricing Engine",
+      "errors": []
+    },
+    {
+      "route": "capacity-matcher",
+      "viewport": "1440x900",
+      "title": "LoadFlow Agent | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 2096,
+      "links": 105,
+      "heading": "LoadFlow Agent",
+      "errors": []
+    },
+    {
+      "route": "invoice-processing",
+      "viewport": "1440x900",
+      "title": "InvoiceFlow Agent | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 2349,
+      "links": 104,
+      "heading": "InvoiceFlow Agent",
+      "errors": []
+    },
+    {
+      "route": "shipment-tracking",
+      "viewport": "1440x900",
+      "title": "TrackFlow Agent | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 2461,
+      "links": 104,
+      "heading": "TrackFlow Agent",
+      "errors": []
+    },
+    {
+      "route": "voice-assistant",
+      "viewport": "1440x900",
+      "title": "Voice Agent | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 2114,
+      "links": 105,
+      "heading": "Voice Agent",
+      "errors": []
+    },
+    {
+      "route": "messaging-assistant",
+      "viewport": "1440x900",
+      "title": "Chat Assistant | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 2014,
+      "links": 105,
+      "heading": "Chat Assistant",
+      "errors": []
+    },
+    {
+      "route": "portal-navigator",
+      "viewport": "1440x900",
+      "title": "RPA and Workflow Automation | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 3107,
+      "links": 105,
+      "heading": "RPA and Workflow Automation",
+      "errors": []
+    },
+    {
+      "route": "custom-agent",
+      "viewport": "1440x900",
+      "title": "Custom Agentic AI | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 1797,
+      "links": 105,
+      "heading": "Custom Agentic AI",
+      "errors": []
+    },
+    {
+      "route": "freight-brokers",
+      "viewport": "1440x900",
+      "title": "Logistics Studio for freight brokers | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 1711,
+      "links": 105,
+      "heading": "Logistics Studio for freight brokers",
+      "errors": []
+    },
+    {
+      "route": "truckload-carriers",
+      "viewport": "1440x900",
+      "title": "Logistics Studio for truckload carriers | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 1736,
+      "links": 105,
+      "heading": "Logistics Studio for truckload carriers",
+      "errors": []
+    },
+    {
+      "route": "ltl-carriers",
+      "viewport": "1440x900",
+      "title": "Logistics Studio for ltl carriers | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 1700,
+      "links": 105,
+      "heading": "Logistics Studio for ltl carriers",
+      "errors": []
+    },
+    {
+      "route": "shippers",
+      "viewport": "1440x900",
+      "title": "Logistics Studio for shippers | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 1704,
+      "links": 105,
+      "heading": "Logistics Studio for shippers",
+      "errors": []
+    },
+    {
+      "route": "warehouses-3pl",
+      "viewport": "1440x900",
+      "title": "Logistics Studio for warehouses and 3pls | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 1704,
+      "links": 105,
+      "heading": "Logistics Studio for warehouses and 3pls",
+      "errors": []
+    },
+    {
+      "route": "orchestration-studio",
+      "viewport": "1440x900",
+      "title": "Orchestration Studio | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 1056,
+      "links": 104,
+      "heading": "Orchestration Studio",
+      "errors": []
+    },
+    {
+      "route": "context-vault",
+      "viewport": "1440x900",
+      "title": "Context Vault | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 1035,
+      "links": 104,
+      "heading": "Context Vault",
+      "errors": []
+    },
+    {
+      "route": "guardrail-engine",
+      "viewport": "1440x900",
+      "title": "Guardrail Engine | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 982,
+      "links": 104,
+      "heading": "Guardrail Engine",
+      "errors": []
+    },
+    {
+      "route": "trust-security",
+      "viewport": "1440x900",
+      "title": "Trust and Security | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 984,
+      "links": 104,
+      "heading": "Trust and Security",
+      "errors": []
+    },
+    {
+      "route": "tms",
+      "viewport": "1440x900",
+      "title": "TMS integration | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 1596,
+      "links": 101,
+      "heading": "TMS integration",
+      "errors": []
+    },
+    {
+      "route": "external-apis-mcp",
+      "viewport": "1440x900",
+      "title": "External APIs and MCP | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 1536,
+      "links": 101,
+      "heading": "External APIs and MCP",
+      "errors": []
+    },
+    {
+      "route": "communication-channels",
+      "viewport": "1440x900",
+      "title": "Communication channels | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 1474,
+      "links": 101,
+      "heading": "Communication channels",
+      "errors": []
+    },
+    {
+      "route": "business-platforms",
+      "viewport": "1440x900",
+      "title": "Business platforms | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 1693,
+      "links": 101,
+      "heading": "Business platforms",
+      "errors": []
+    },
+    {
+      "route": "enterprise-applications",
+      "viewport": "1440x900",
+      "title": "Enterprise Services | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 1946,
+      "links": 103,
+      "heading": "Enterprise Services",
+      "errors": []
+    },
+    {
+      "route": "edi-services",
+      "viewport": "1440x900",
+      "title": "EDI Services | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 1839,
+      "links": 103,
+      "heading": "EDI Services",
+      "errors": []
+    },
+    {
+      "route": "middleware-integration",
+      "viewport": "1440x900",
+      "title": "Integration Services | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 1553,
+      "links": 103,
+      "heading": "Integration Services",
+      "errors": []
+    },
+    {
+      "route": "platform",
+      "viewport": "1440x900",
+      "title": "One platform behind every automated freight decision | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 1622,
+      "links": 104,
+      "heading": "One platform behind every automated freight decision",
+      "errors": []
+    },
+    {
+      "route": "agents",
+      "viewport": "1440x900",
+      "title": "The agent fleet | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 1589,
+      "links": 111,
+      "heading": "The agent fleet",
+      "errors": []
+    },
+    {
+      "route": "solutions",
+      "viewport": "1440x900",
+      "title": "Solutions for every seat in freight | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 837,
+      "links": 105,
+      "heading": "Solutions for every seat in freight",
+      "errors": []
+    },
+    {
+      "route": "services",
+      "viewport": "1440x900",
+      "title": "Engineering services for logistics | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 1061,
+      "links": 103,
+      "heading": "Engineering services for logistics",
+      "errors": []
+    },
+    {
+      "route": "integrations",
+      "viewport": "1440x900",
+      "title": "Integrations | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 2142,
+      "links": 108,
+      "heading": "Integrations",
+      "errors": []
+    },
+    {
+      "route": "company",
+      "viewport": "1440x900",
+      "title": "We take the manual work out of freight | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 1223,
+      "links": 101,
+      "heading": "We take the manual work out of freight",
+      "errors": []
+    },
+    {
+      "route": "book-a-demo",
+      "viewport": "1440x900",
+      "title": "Get in Touch | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 272,
+      "links": 96,
+      "heading": "Book a demo of Logistics Studio",
+      "errors": []
+    },
+    {
+      "route": "login",
+      "viewport": "1440x900",
+      "title": "Sign in | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 109,
+      "links": 97,
+      "heading": "Sign in",
+      "errors": []
+    },
+    {
+      "route": "about",
+      "viewport": "1440x900",
+      "title": "Orchestrating people, AI agents and systems across freight . | Logistics Studio",
+      "sw": 1440,
+      "vw": 1440,
+      "homeVisible": false,
+      "content": 3277,
+      "links": 99,
+      "heading": "Orchestrating people, AI agents and systems across freight.",
+      "errors": []
+    },
+    {
+      "route": "home",
+      "viewport": "2560x1440",
+      "title": "Logistics Studio | AI Freight Automation, EDI & Engineering",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": true,
+      "content": 0,
+      "links": 125,
+      "heading": "Freight, orchestrated.From partner to payment.",
+      "errors": []
+    },
+    {
+      "route": "order-creator",
+      "viewport": "2560x1440",
+      "title": "Mail2Order Agent | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 2498,
+      "links": 105,
+      "heading": "Mail2Order Agent",
+      "errors": []
+    },
+    {
+      "route": "document-reader",
+      "viewport": "2560x1440",
+      "title": "DocFlow Agent | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 2355,
+      "links": 105,
+      "heading": "DocFlow Agent",
+      "errors": []
+    },
+    {
+      "route": "rate-negotiator",
+      "viewport": "2560x1440",
+      "title": "Intelligent Pricing Engine | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 2087,
+      "links": 105,
+      "heading": "Intelligent Pricing Engine",
+      "errors": []
+    },
+    {
+      "route": "capacity-matcher",
+      "viewport": "2560x1440",
+      "title": "LoadFlow Agent | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 2096,
+      "links": 105,
+      "heading": "LoadFlow Agent",
+      "errors": []
+    },
+    {
+      "route": "invoice-processing",
+      "viewport": "2560x1440",
+      "title": "InvoiceFlow Agent | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 2349,
+      "links": 104,
+      "heading": "InvoiceFlow Agent",
+      "errors": []
+    },
+    {
+      "route": "shipment-tracking",
+      "viewport": "2560x1440",
+      "title": "TrackFlow Agent | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 2461,
+      "links": 104,
+      "heading": "TrackFlow Agent",
+      "errors": []
+    },
+    {
+      "route": "voice-assistant",
+      "viewport": "2560x1440",
+      "title": "Voice Agent | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 2114,
+      "links": 105,
+      "heading": "Voice Agent",
+      "errors": []
+    },
+    {
+      "route": "messaging-assistant",
+      "viewport": "2560x1440",
+      "title": "Chat Assistant | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 2014,
+      "links": 105,
+      "heading": "Chat Assistant",
+      "errors": []
+    },
+    {
+      "route": "portal-navigator",
+      "viewport": "2560x1440",
+      "title": "RPA and Workflow Automation | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 3107,
+      "links": 105,
+      "heading": "RPA and Workflow Automation",
+      "errors": []
+    },
+    {
+      "route": "custom-agent",
+      "viewport": "2560x1440",
+      "title": "Custom Agentic AI | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 1797,
+      "links": 105,
+      "heading": "Custom Agentic AI",
+      "errors": []
+    },
+    {
+      "route": "freight-brokers",
+      "viewport": "2560x1440",
+      "title": "Logistics Studio for freight brokers | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 1711,
+      "links": 105,
+      "heading": "Logistics Studio for freight brokers",
+      "errors": []
+    },
+    {
+      "route": "truckload-carriers",
+      "viewport": "2560x1440",
+      "title": "Logistics Studio for truckload carriers | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 1736,
+      "links": 105,
+      "heading": "Logistics Studio for truckload carriers",
+      "errors": []
+    },
+    {
+      "route": "ltl-carriers",
+      "viewport": "2560x1440",
+      "title": "Logistics Studio for ltl carriers | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 1700,
+      "links": 105,
+      "heading": "Logistics Studio for ltl carriers",
+      "errors": []
+    },
+    {
+      "route": "shippers",
+      "viewport": "2560x1440",
+      "title": "Logistics Studio for shippers | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 1704,
+      "links": 105,
+      "heading": "Logistics Studio for shippers",
+      "errors": []
+    },
+    {
+      "route": "warehouses-3pl",
+      "viewport": "2560x1440",
+      "title": "Logistics Studio for warehouses and 3pls | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 1704,
+      "links": 105,
+      "heading": "Logistics Studio for warehouses and 3pls",
+      "errors": []
+    },
+    {
+      "route": "orchestration-studio",
+      "viewport": "2560x1440",
+      "title": "Orchestration Studio | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 1056,
+      "links": 104,
+      "heading": "Orchestration Studio",
+      "errors": []
+    },
+    {
+      "route": "context-vault",
+      "viewport": "2560x1440",
+      "title": "Context Vault | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 1035,
+      "links": 104,
+      "heading": "Context Vault",
+      "errors": []
+    },
+    {
+      "route": "guardrail-engine",
+      "viewport": "2560x1440",
+      "title": "Guardrail Engine | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 982,
+      "links": 104,
+      "heading": "Guardrail Engine",
+      "errors": []
+    },
+    {
+      "route": "trust-security",
+      "viewport": "2560x1440",
+      "title": "Trust and Security | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 984,
+      "links": 104,
+      "heading": "Trust and Security",
+      "errors": []
+    },
+    {
+      "route": "tms",
+      "viewport": "2560x1440",
+      "title": "TMS integration | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 1596,
+      "links": 101,
+      "heading": "TMS integration",
+      "errors": []
+    },
+    {
+      "route": "external-apis-mcp",
+      "viewport": "2560x1440",
+      "title": "External APIs and MCP | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 1536,
+      "links": 101,
+      "heading": "External APIs and MCP",
+      "errors": []
+    },
+    {
+      "route": "communication-channels",
+      "viewport": "2560x1440",
+      "title": "Communication channels | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 1474,
+      "links": 101,
+      "heading": "Communication channels",
+      "errors": []
+    },
+    {
+      "route": "business-platforms",
+      "viewport": "2560x1440",
+      "title": "Business platforms | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 1693,
+      "links": 101,
+      "heading": "Business platforms",
+      "errors": []
+    },
+    {
+      "route": "enterprise-applications",
+      "viewport": "2560x1440",
+      "title": "Enterprise Services | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 1946,
+      "links": 103,
+      "heading": "Enterprise Services",
+      "errors": []
+    },
+    {
+      "route": "edi-services",
+      "viewport": "2560x1440",
+      "title": "EDI Services | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 1839,
+      "links": 103,
+      "heading": "EDI Services",
+      "errors": []
+    },
+    {
+      "route": "middleware-integration",
+      "viewport": "2560x1440",
+      "title": "Integration Services | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 1553,
+      "links": 103,
+      "heading": "Integration Services",
+      "errors": []
+    },
+    {
+      "route": "platform",
+      "viewport": "2560x1440",
+      "title": "One platform behind every automated freight decision | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 1622,
+      "links": 104,
+      "heading": "One platform behind every automated freight decision",
+      "errors": []
+    },
+    {
+      "route": "agents",
+      "viewport": "2560x1440",
+      "title": "The agent fleet | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 1589,
+      "links": 111,
+      "heading": "The agent fleet",
+      "errors": []
+    },
+    {
+      "route": "solutions",
+      "viewport": "2560x1440",
+      "title": "Solutions for every seat in freight | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 837,
+      "links": 105,
+      "heading": "Solutions for every seat in freight",
+      "errors": []
+    },
+    {
+      "route": "services",
+      "viewport": "2560x1440",
+      "title": "Engineering services for logistics | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 1061,
+      "links": 103,
+      "heading": "Engineering services for logistics",
+      "errors": []
+    },
+    {
+      "route": "integrations",
+      "viewport": "2560x1440",
+      "title": "Integrations | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 2142,
+      "links": 108,
+      "heading": "Integrations",
+      "errors": []
+    },
+    {
+      "route": "company",
+      "viewport": "2560x1440",
+      "title": "We take the manual work out of freight | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 1223,
+      "links": 101,
+      "heading": "We take the manual work out of freight",
+      "errors": []
+    },
+    {
+      "route": "book-a-demo",
+      "viewport": "2560x1440",
+      "title": "Get in Touch | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 272,
+      "links": 96,
+      "heading": "Book a demo of Logistics Studio",
+      "errors": []
+    },
+    {
+      "route": "login",
+      "viewport": "2560x1440",
+      "title": "Sign in | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 109,
+      "links": 97,
+      "heading": "Sign in",
+      "errors": []
+    },
+    {
+      "route": "about",
+      "viewport": "2560x1440",
+      "title": "Orchestrating people, AI agents and systems across freight . | Logistics Studio",
+      "sw": 2560,
+      "vw": 2560,
+      "homeVisible": false,
+      "content": 3277,
+      "links": 99,
+      "heading": "Orchestrating people, AI agents and systems across freight.",
+      "errors": []
+    }
+  ],
+  "playback": [
+    {
+      "route": "home",
+      "viewport": "1440x900",
+      "errors": [],
+      "samples": [
+        [
+          {
+            "opacity": 1,
+            "time": 0.42,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 22.125,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 0.93,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 22.125,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 1.44,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 22.125,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 1.95,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 22.125,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 2.46,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 22.125,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 2.98,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0.06,
+            "duration": 22.125,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 3.49,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0.529286,
+            "time": 0.58,
+            "duration": 22.125,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 1,
+            "time": 1.09,
+            "duration": 22.125,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 1,
+            "time": 1.61,
+            "duration": 22.125,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 1,
+            "time": 2.12,
+            "duration": 22.125,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 1,
+            "time": 2.63,
+            "duration": 22.125,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 1,
+            "time": 3.14,
+            "duration": 22.125,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 1,
+            "time": 3.65,
+            "duration": 22.125,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 1,
+            "time": 4.17,
+            "duration": 22.125,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ]
+      ]
+    },
+    {
+      "route": "document-reader",
+      "viewport": "390x844",
+      "errors": [],
+      "samples": [
+        [
+          {
+            "opacity": 1,
+            "time": 0.46,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 0.97,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 1.48,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 1.99,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 2.5,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 3.01,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 3.51,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0.5384,
+            "time": 0.5,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 1,
+            "time": 1.01,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 1,
+            "time": 1.52,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 1,
+            "time": 2.02,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 1,
+            "time": 2.54,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 0,
+            "time": 0.04,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 1,
+            "time": 3.06,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 0.641046,
+            "time": 0.55,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 1,
+            "time": 3.56,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 1.06,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 1.57,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 2.08,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 2.59,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 3.1,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0.0512308,
+            "time": 0.1,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 3.62,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0.846154,
+            "time": 0.62,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 1,
+            "time": 1.12,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ]
+      ]
+    },
+    {
+      "route": "custom-agent",
+      "viewport": "2560x1440",
+      "errors": [],
+      "samples": [
+        [
+          {
+            "opacity": 1,
+            "time": 0.39,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 0.9,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 1.41,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 1.93,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 2.44,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 2.95,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 3.46,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0.435885,
+            "time": 0.44,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 1,
+            "time": 0.95,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 1,
+            "time": 1.46,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 1,
+            "time": 1.97,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 1,
+            "time": 2.48,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 1,
+            "time": 2.99,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 0.461506,
+            "time": 0.48,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 1,
+            "time": 3.5,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 0.99,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 1.5,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 2.01,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 2.53,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 3.04,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0,
+            "time": 0.03,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 1,
+            "time": 3.55,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 0.692254,
+            "time": 0.54,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ],
+        [
+          {
+            "opacity": 0,
+            "time": 0,
+            "duration": 4.25,
+            "paused": true,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          },
+          {
+            "opacity": 1,
+            "time": 1.04,
+            "duration": 4.25,
+            "paused": false,
+            "ready": 4,
+            "ended": false,
+            "error": 0
+          }
+        ]
+      ]
+    }
+  ],
+  "missing_links": []
+}

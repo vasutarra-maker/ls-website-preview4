@@ -1,0 +1,254 @@
+{
+  "home": {
+    "file": "index.html",
+    "title": "Logistics Studio | AI Freight Automation, EDI & Engineering",
+    "description": "AI and automation, EDI integration and custom engineering for 3PLs, freight brokers and carriers. Orchestrate freight from partner to payment.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "order-creator": {
+    "file": "order-creator.html",
+    "title": "Mail2Order Agent | Logistics Studio",
+    "description": "Builds a dispatchable load from a rate confirmation, an email or a quote, then writes it straight to your TMS.",
+    "image": "Vids/refresh/agent-mail2order.webp",
+    "index": true
+  },
+  "document-reader": {
+    "file": "document-reader.html",
+    "title": "DocFlow Agent | Logistics Studio",
+    "description": "Reads every freight document that arrives, extracts the fields that matter and files them against the right load.",
+    "image": "Vids/refresh/agent-docflow.webp",
+    "index": true
+  },
+  "rate-negotiator": {
+    "file": "rate-negotiator.html",
+    "title": "Intelligent Pricing Engine | Logistics Studio",
+    "description": "Prices incoming tenders, counters carriers within your margin rules and escalates anything outside them.",
+    "image": "Vids/refresh/agent-pricing.webp",
+    "index": true
+  },
+  "capacity-matcher": {
+    "file": "capacity-matcher.html",
+    "title": "LoadFlow Agent | Logistics Studio",
+    "description": "Posts open loads across boards, ranks carriers on fit and compliance, and hands the best matches to outreach.",
+    "image": "Vids/refresh/agent-loadflow.webp",
+    "index": true
+  },
+  "invoice-processing": {
+    "file": "invoice-processing.html",
+    "title": "InvoiceFlow Agent | Logistics Studio",
+    "description": "Checks every carrier invoice against the rate con and POD, holds unauthorized accessorials for AP review and gets clean AR invoices out faster.",
+    "image": "Vids/refresh/agent-invoiceflow.webp",
+    "index": true
+  },
+  "shipment-tracking": {
+    "file": "shipment-tracking.html",
+    "title": "TrackFlow Agent | Logistics Studio",
+    "description": "Combines ELD telematics, automated check calls and predictive ETAs from traffic, weather and hours of service so exceptions are caught before windows are\u2026",
+    "image": "Vids/refresh/agent-trackflow.webp",
+    "index": true
+  },
+  "voice-assistant": {
+    "file": "voice-assistant.html",
+    "title": "Voice Agent | Logistics Studio",
+    "description": "Answers and places phone calls with carriers, drivers and customers in natural conversation, and closes the loop.",
+    "image": "Vids/refresh/agent-voice.webp",
+    "index": true
+  },
+  "messaging-assistant": {
+    "file": "messaging-assistant.html",
+    "title": "Chat Assistant | Logistics Studio",
+    "description": "Handles chat, SMS and email conversations with carriers, drivers and customers, with the same rules as your team.",
+    "image": "Vids/refresh/agent-chat.webp",
+    "index": true
+  },
+  "portal-navigator": {
+    "file": "portal-navigator.html",
+    "title": "RPA and Workflow Automation | Logistics Studio",
+    "description": "Signs in to carrier, shipper and facility portals that have no API, and automates repetitive browser and back-office clicks for your team.",
+    "image": "Vids/refresh/agent-rpa.webp",
+    "index": true
+  },
+  "custom-agent": {
+    "file": "custom-agent.html",
+    "title": "Custom Agentic AI | Logistics Studio",
+    "description": "Build an agent for the process that is unique to your operation, using the same workflows, knowledge and guardrails.",
+    "image": "Vids/refresh/agent-custom.webp",
+    "index": true
+  },
+  "freight-brokers": {
+    "file": "freight-brokers.html",
+    "title": "Logistics Studio for freight brokers | Logistics Studio",
+    "description": "Quote faster, cover more and protect margin on every tender.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "truckload-carriers": {
+    "file": "truckload-carriers.html",
+    "title": "Logistics Studio for truckload carriers | Logistics Studio",
+    "description": "Keep trucks loaded and drivers moving with less office overhead.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "ltl-carriers": {
+    "file": "ltl-carriers.html",
+    "title": "Logistics Studio for ltl carriers | Logistics Studio",
+    "description": "Handle high shipment volume without growing the back office.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "shippers": {
+    "file": "shippers.html",
+    "title": "Logistics Studio for shippers | Logistics Studio",
+    "description": "Run procurement, tendering and tracking with fewer manual steps.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "warehouses-3pl": {
+    "file": "warehouses-3pl.html",
+    "title": "Logistics Studio for warehouses and 3pls | Logistics Studio",
+    "description": "Coordinate docks, documents and customers across every site.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "orchestration-studio": {
+    "file": "orchestration-studio.html",
+    "title": "Orchestration Studio | Logistics Studio",
+    "description": "Design how a job gets done once, then let it run on its own.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "context-vault": {
+    "file": "context-vault.html",
+    "title": "Context Vault | Logistics Studio",
+    "description": "Give every agent your contracts, account rules and history.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "guardrail-engine": {
+    "file": "guardrail-engine.html",
+    "title": "Guardrail Engine | Logistics Studio",
+    "description": "The rules agents work within, set company wide, per customer or per site.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "trust-security": {
+    "file": "trust-security.html",
+    "title": "Trust and Security | Logistics Studio",
+    "description": "SSO, role based access, isolated data and an audit trail of every action.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "tms": {
+    "file": "tms.html",
+    "title": "TMS integration | Logistics Studio",
+    "description": "Two way sync with the TMS you already run, on one shared freight model.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "external-apis-mcp": {
+    "file": "external-apis-mcp.html",
+    "title": "External APIs and MCP | Logistics Studio",
+    "description": "Tools your agents can call, and tools you can expose, through any API or MCP server.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "communication-channels": {
+    "file": "communication-channels.html",
+    "title": "Communication channels | Logistics Studio",
+    "description": "Email, phone, SMS and chat, all connected to the same agents and one trail on every load.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "business-platforms": {
+    "file": "business-platforms.html",
+    "title": "Business platforms | Logistics Studio",
+    "description": "Automation that reaches the back office: service desk, CRM, billing and data, kept in step with freight work.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "enterprise-applications": {
+    "file": "enterprise-applications.html",
+    "title": "Enterprise Services | Logistics Studio",
+    "description": "Custom TMS modules, APIs and web applications engineered for brokers, 3PLs and carriers.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "edi-services": {
+    "file": "edi-services.html",
+    "title": "EDI Services | Logistics Studio",
+    "description": "End to end EDI, from partner onboarding and mapping to testing, integration and managed support.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "middleware-integration": {
+    "file": "middleware-integration.html",
+    "title": "Integration Services | Logistics Studio",
+    "description": "Reusable, API led integration that connects your TMS, WMS, ERP and partner systems into one flow of data.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "platform": {
+    "file": "platform.html",
+    "title": "One platform behind every automated freight decision | Logistics Studio",
+    "description": "Not a chatbot bolted onto a TMS. Workflows carry the process, agents do the work, context grounds them and guardrails set what they can commit to.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "agents": {
+    "file": "agents.html",
+    "title": "The agent fleet | Logistics Studio",
+    "description": "Ten specialised agents that do real freight work inside your systems and within your rules.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "solutions": {
+    "file": "solutions.html",
+    "title": "Solutions for every seat in freight | Logistics Studio",
+    "description": "Whether you broker, haul, ship or store, the same platform takes on the routine work your team is buried in.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "services": {
+    "file": "services.html",
+    "title": "Engineering services for logistics | Logistics Studio",
+    "description": "Custom applications, EDI and integration delivered by engineers who already know how freight moves. Engage us for a project, a dedicated team or a managed\u2026",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "integrations": {
+    "file": "integrations.html",
+    "title": "Integrations | Logistics Studio",
+    "description": "Logistics Studio works through the systems you already run. Your TMS stays the source of truth.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "company": {
+    "file": "company.html",
+    "title": "We take the manual work out of freight | Logistics Studio",
+    "description": "Logistics Studio is an AI native company focused on logistics and supply chain, delivering solutions through AI agents. We are part of the Imaginnovate\u2026",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  },
+  "book-a-demo": {
+    "file": "book-a-demo.html",
+    "title": "Get in Touch | Logistics Studio",
+    "description": "Talk with Logistics Studio about freight AI agents, automation, EDI integration and custom engineering for your operations.",
+    "image": "Vids/refresh/closing-freight.webp",
+    "index": true
+  },
+  "login": {
+    "file": "login.html",
+    "title": "Sign in | Logistics Studio",
+    "description": "Customer sign in opens in the Logistics Studio app. This preview does not include the app.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": false
+  },
+  "about": {
+    "file": "about.html",
+    "title": "Orchestrating people, AI agents and systems across freight . | Logistics Studio",
+    "description": "What started as a logistics engineering team has grown into an AI native studio that runs supply chain operations through agents, from partner to payment.",
+    "image": "Vids/refresh/hero-main.webp",
+    "index": true
+  }
+}

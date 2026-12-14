@@ -1,0 +1,43 @@
+{
+  "scope": "Timeline correction only; no new media, no changes to media bytes, visual quality not certified.",
+  "timeline": [
+    {
+      "chapter": 1,
+      "time": "08:58:00"
+    },
+    {
+      "chapter": 2,
+      "time": "08:58:45"
+    },
+    {
+      "chapter": 3,
+      "time": "09:05:00"
+    },
+    {
+      "chapter": 4,
+      "time": "09:09:00"
+    },
+    {
+      "chapter": 5,
+      "time": "18:12:00"
+    },
+    {
+      "chapter": 6,
+      "time": "18:20:00"
+    }
+  ],
+  "reason": "45-second quote measured from order arrival; evening delivery allows a full road-transit interval on existing illustrative Kansas City\u2013Dallas lane; no actual shipment metrics are asserted.",
+  "planned_arrival": "17:30",
+  "predicted_eta": "18:40",
+  "actual_delivery": "18:12",
+  "invoice": "18:20",
+  "checks": [
+    "JavaScript syntax passed node --check",
+    "Six static timestamps equal six JS chapter timestamps",
+    "Initial HUD clock matches chapter 01",
+    "Quote elapsed 45 seconds; approval elapsed 11 minutes; invoice elapsed 8 minutes from POD",
+    "All six media references retained",
+    "Mocked chapter-state test: desktop/mobile, all six steps forward and backward, timestamp/HUD/video/dot parity (reduced-motion branch)"
+  ],
+  "limitations": "Full browser navigation was blocked by the environment, so actual playback, rendering and responsive visual layout were not verified. Existing chapter footage was intentionally preserved; no newly generated footage is included."
+}

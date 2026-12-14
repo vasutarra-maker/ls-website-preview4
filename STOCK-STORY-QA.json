@@ -1,0 +1,50 @@
+{
+  "stock_edit": true,
+  "new_generation_credits": 0,
+  "old_chapter_media_removed": true,
+  "video_decode": [
+    {
+      "file": "story-film.mp4",
+      "decode_ok": true,
+      "metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "24/1"
+          }
+        ],
+        "format": {
+          "duration": "32.291667"
+        }
+      }
+    },
+    {
+      "file": "story-film-mobile.mp4",
+      "decode_ok": true,
+      "metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "24/1"
+          }
+        ],
+        "format": {
+          "duration": "32.291667"
+        }
+      }
+    }
+  ],
+  "js_syntax_ok": true,
+  "static_story_video_elements": 1,
+  "quote_seconds": 45,
+  "browser_test": "Blocked by administrator for file:// and http://localhost; full playback and responsive layout not verified",
+  "source_limitations": "Existing stock pool; same office performer in separate excerpts. Highway and paperwork inserts illustrate the process and are not verified same truck or a real POD. Product UI is illustrative."
+}

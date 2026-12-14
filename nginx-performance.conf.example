@@ -1,0 +1,18 @@
+# Include in the production server block after configuring HTTPS and root.
+# MP4 files should be served with byte-range support (Nginx static files do this).
+gzip on;
+gzip_vary on;
+gzip_min_length 1024;
+gzip_types text/css application/javascript application/json application/xml image/svg+xml;
+location ~* \\.(mp4|webp|png|jpg|svg|woff2)$ {
+    expires 7d;
+    add_header Cache-Control "public, max-age=604800";
+    try_files $uri =404;
+}
+location ~* \\.(css|js)$ {
+    expires 1d;
+    try_files $uri =404;
+}
+location / {
+    try_files $uri $uri/ =404;
+}

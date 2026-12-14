@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Run configure-seo.py with the production domain to add the sitemap URL.
